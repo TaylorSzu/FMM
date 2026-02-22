@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: fmm
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/fmm
+    username: root
+    password: tos200689
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    open-in-view: false
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+
+  threads:
+    virtual:
+      enabled: true
+  web:
+    error:
+      include-stacktrace: on-param
+
+logging:
+  level:
+    org.springframework.security: debug
